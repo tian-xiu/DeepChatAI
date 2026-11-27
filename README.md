@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | ![Session list](screenshots/1-sessions.png) | ![Chat](screenshots/2-chat.png) | ![Settings](screenshots/3-settings.png) |
 
-> Screenshots are being added (taken on a real device).
+> Screenshots are AI-generated UI previews; real-device photos will replace them later.
 
 ## Features
 

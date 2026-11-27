@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | ![会话列表](screenshots/1-sessions.png) | ![对话](screenshots/2-chat.png) | ![设置](screenshots/3-settings.png) |
 
-> 截图正在补充中（实机拍摄）。
+> 截图为 AI 生成的界面示意，之后会换成实机截图。
 
 ## 功能
 
