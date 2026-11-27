@@ -1,0 +1,18 @@
+// Sets the authenticated egress proxy for Gradle from the environment.
+// No credentials are stored in this file: they are parsed at runtime from
+// the https_proxy environment variable and only held in memory.
+def proxyUrl = System.getenv("https_proxy") ?: System.getenv("HTTPS_PROXY")
+if (proxyUrl) {
+    def m = proxyUrl =~ /https?:\/\/([^:]+):([^@]+)@([^:]+):(\d+)/
+    if (m.find()) {
+        System.setProperty("https.proxyHost", m.group(3))
+        System.setProperty("https.proxyPort", m.group(4))
+        System.setProperty("https.proxyUser", m.group(1))
+        System.setProperty("https.proxyPassword", m.group(2))
+        System.setProperty("http.proxyHost", m.group(3))
+        System.setProperty("http.proxyPort", m.group(4))
+        System.setProperty("http.proxyUser", m.group(1))
+        System.setProperty("http.proxyPassword", m.group(2))
+        System.setProperty("http.nonProxyHosts", "localhost|127.0.0.1")
+    }
+}

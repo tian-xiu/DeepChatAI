@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_reincarnate"
+        android:title="压缩对话（转生）"
+        android:showAsAction="never" />
+    <item
+        android:id="@+id/action_memory_toggle"
+        android:title="长期记忆：开"
+        android:showAsAction="never" />
+    <item
+        android:id="@+id/action_share_md"
+        android:title="分享为 Markdown"
+        android:showAsAction="never" />
+    <item
+        android:id="@+id/action_share_json"
+        android:title="分享为 JSON"
+        android:showAsAction="never" />
+    <item
+        android:id="@+id/action_clear_conv"
+        android:title="清空本会话消息"
+        android:showAsAction="never" />
+    <item
+        android:id="@+id/action_settings"
+        android:title="设置"
+        android:showAsAction="never" />
+</menu>

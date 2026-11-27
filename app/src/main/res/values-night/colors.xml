@@ -1,0 +1,12 @@
+<resources>
+    <color name="colorPrimary">#8AB4F8</color>
+    <color name="colorPrimaryDark">#8AB4F8</color>
+    <color name="accent">#8AB4F8</color>
+    <color name="code_bg">#2B2B2B</color>
+    <color name="muted">#AAAAAA</color>
+    <color name="input_area_bg">#1E1E1E</color>
+    <color name="input_bg">#2C2C2C</color>
+    <color name="divider">#333333</color>
+    <color name="drawer_bg">#121212</color>
+    <color name="item_selected_bg">#1F2A3A</color>
+</resources>

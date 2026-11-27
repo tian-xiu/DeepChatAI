@@ -1,0 +1,14 @@
+# Build outputs
+build-manual/
+app/build/
+.gradle/
+*.iml
+.idea/
+local.properties
+
+# Signing: each builder generates their own debug key on first build
+debug.keystore
+
+# OS / editor
+.DS_Store
+Thumbs.db
